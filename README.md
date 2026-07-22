@@ -1,2 +1,2 @@
 # javascript-project
-simon-says game
+Simon-says game.
